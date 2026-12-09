@@ -264,19 +264,19 @@
 | **[International Journal of Green Energy](https://www.tandfonline.com/journals/ljge20)** | **3.7** | **3** | **热力学(3); 绿色可持续发展技术(4); 能源与燃料(4)** | | **电机工程学会(T3)** | **No** | **[ablesci](https://www.ablesci.com/journal/detail?id=5VzVj5)** |
 | **[Journal of Failure Analysis and Prevention](https://link.springer.com/journal/11668)** | **1.8** | **4** | **工程：综合(4)** | | **有色金属学会(T2)** | **No** | **[ablesci](https://www.ablesci.com/journal/detail?id=5VzVj5)** |
 | **[ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering](https://ascelibrary.org/journal/ajrua6)** | **2.9** | **3** | **工程：土木(3)** | | **职业安全健康协会(T3)** | **No** | **[ablesci](https://www.ablesci.com/journal/detail?id=pWGwxp)** |
-| [International Journal of Pattern Recognition and Artificial Intelligence](https://www.worldscientific.com/worldscinet/ijprai) | 0.9 | 4 | **计算机：人工智能(4)** | |  | **NO** | [absci](https://www.ablesci.com/journal/detail?id=rz0QO5) |
-| **[IEEE Transactions on Industrial Cyber-Physical Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9984155)** | **7.4** |  |  | |  | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=Db3gyr)** |
-| **[Journal of Nondestructive Evaluation](https://link.springer.com/journal/10921)** | **3.0** | **3** | **材料科学：表征与测试(2)** | |  | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=po74Vp)** |
+| [International Journal of Pattern Recognition and Artificial Intelligence](https://www.worldscientific.com/worldscinet/ijprai) | 0.9 | 4 | **计算机：人工智能(4)** | |  | **NO** | [ablesci](https://www.ablesci.com/journal/detail?id=rz0QO5) |
+| **[IEEE Transactions on Industrial Cyber-Physical Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9984155)** | **7.4** |  |  | |  | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=Db3gyr)** |
+| **[Journal of Nondestructive Evaluation](https://link.springer.com/journal/10921)** | **3.0** | **3** | **材料科学：表征与测试(2)** | |  | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=po74Vp)** |
 | **[Engineering Proceedings](https://www.mdpi.com/journal/engproc)** |  |  |  | |  |  |                                                              |
-| **[Engineering Computations](https://www.emerald.com/ec)** | **2.1** | **3** | **计算机：跨学科应用(4); 工程：综合(4); 数学跨学科应用(4); 力学(4)** | | **中国数学会(T3)** | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=p6n9lp)** |
-| **[Surface Review and Letters](https://www.worldscientific.com/worldscinet/srl)** | **1.1** | **4** | **物理：凝聚态物理(4)** | |  | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=DYl005)** |
+| **[Engineering Computations](https://www.emerald.com/ec)** | **2.1** | **3** | **计算机：跨学科应用(4); 工程：综合(4); 数学跨学科应用(4); 力学(4)** | | **中国数学会(T3)** | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=p6n9lp)** |
+| **[Surface Review and Letters](https://www.worldscientific.com/worldscinet/srl)** | **1.1** | **4** | **物理：凝聚态物理(4)** | |  | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=DYl005)** |
 | **[SDHM Structural Durability and Health Monitoring](https://www.techscience.com/journal/sdhm)** |  |  |  | |  |  |                                                              |
-| **[World Electric Vehicle Journal](https://www.mdpi.com/journal/wevj)** | **3.3** | **3** | **工程：电子与电气(3);运输科技(4)** | |  | **YES** | **[absci](https://www.ablesci.com/journal/detail?id=5N193p)** |
-| **[Infrared Physics & Technology](https://www.sciencedirect.com/journal/infrared-physics-and-technology)** | **3.8** | **2** | **仪器仪表(3); 光学(3); 物理：应用(3)** | | **中国核学会(T3);中国光学工程学会(T3)** | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=pLav25)** |
-| **[Applied System Innovation](https://www.mdpi.com/journal/asi)** | **3.4** | **3** | **计算机：信息系统(3); 工程：电子与电气(3); 电信学(3);** | |  | **YES** | **[absci](https://www.ablesci.com/journal/detail?id=5Q4aep)** |
-| **[Frontiers in Artificial Intelligence](https://www.frontiersin.org/journals/artificial-intelligence)** | **6.7** | **2** | **计算机：人工智能(3); 计算机：信息系统(3)** | |  | **YES** | **[absci](https://www.ablesci.com/journal/detail?id=DllXAD)** |
-| **[International Journal of Production Research](https://www.tandfonline.com/journals/tprs20)** | **8.7** | **24** | **工程：工业(2); 工程：制造(2); 运筹学与管理科学(2)** | | **中国自动化学会(A);中国仿真学会(T2);管理科学领域(B)** | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=DlZEAp)** |
-| **[Applied Chemistry for Engineering](http://journal.ksiec.or.kr/)** | **1.7** |  | **工程：化工(4)** | |  | **NO** | **[absci](https://www.ablesci.com/journal/detail?id=D4veyp)** |
+| **[World Electric Vehicle Journal](https://www.mdpi.com/journal/wevj)** | **3.3** | **3** | **工程：电子与电气(3);运输科技(4)** | |  | **YES** | **[ablesci](https://www.ablesci.com/journal/detail?id=5N193p)** |
+| **[Infrared Physics & Technology](https://www.sciencedirect.com/journal/infrared-physics-and-technology)** | **3.8** | **2** | **仪器仪表(3); 光学(3); 物理：应用(3)** | | **中国核学会(T3);中国光学工程学会(T3)** | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=pLav25)** |
+| **[Applied System Innovation](https://www.mdpi.com/journal/asi)** | **3.4** | **3** | **计算机：信息系统(3); 工程：电子与电气(3); 电信学(3);** | |  | **YES** | **[ablesci](https://www.ablesci.com/journal/detail?id=5Q4aep)** |
+| **[Frontiers in Artificial Intelligence](https://www.frontiersin.org/journals/artificial-intelligence)** | **6.7** | **2** | **计算机：人工智能(3); 计算机：信息系统(3)** | |  | **YES** | **[ablesci](https://www.ablesci.com/journal/detail?id=DllXAD)** |
+| **[International Journal of Production Research](https://www.tandfonline.com/journals/tprs20)** | **8.7** | **24** | **工程：工业(2); 工程：制造(2); 运筹学与管理科学(2)** | | **中国自动化学会(A);中国仿真学会(T2);管理科学领域(B)** | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=DlZEAp)** |
+| **[Applied Chemistry for Engineering](http://journal.ksiec.or.kr/)** | **1.7** |  | **工程：化工(4)** | |  | **NO** | **[ablesci](https://www.ablesci.com/journal/detail?id=D4veyp)** |
 |  |  |  |  | |  |  |  |
 |  |  |  |  | |  |  |  |
 |  |  |  |  | |  |  |  |
